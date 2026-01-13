@@ -6,4 +6,7 @@
 ## LLMs
 [[Modern LLM Ecosystem]]
 
+## Embeddings
+[[Embeddings]]
+
 
