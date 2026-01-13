@@ -7,6 +7,6 @@
 [[Modern LLM Ecosystem]]
 
 ## Embeddings
-[[Embeddings]]
+[[Embeddings and Two‑Stage Retrieval Systems]]
 
 
