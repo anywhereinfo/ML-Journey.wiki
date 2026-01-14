@@ -1,8 +1,8 @@
 # A non linear journey to ML!!
 
 ## Agentic Architecture
-[[Stanford ACE Framework]]
-
+- [[Stanford ACE Framework]]
+- [[Agentic Reading List]]
 ## LLMs
 [[Modern LLM Ecosystem]]
 
