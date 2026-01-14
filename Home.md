@@ -1,8 +1,5 @@
 # ML — Conceptual Learning Map
 
-This wiki follows the **actual dependency structure** of modern ML systems,
-from foundational learning theory to agentic and long-running AI architectures.
-
 ---
 
 ## Machine Learning
@@ -17,9 +14,9 @@ from foundational learning theory to agentic and long-running AI architectures.
 ##### Embeddings
 - [[Embeddings and Two-Stage Retrieval Systems]]
 
-###### Retrieval Systems
-- [[Rag Course]]
-- RAG experiments: https://github.com/anywhereinfo/rag-learnings
+---
+
+#### Neural Mechanisms
 
 ##### Attention
 - [[Attention Reading]]
@@ -28,10 +25,34 @@ from foundational learning theory to agentic and long-running AI architectures.
 - [[Transformer Summary]]
 - [[Transformer Reading List]]
 
-  **Language Models**
+---
+
+#### Language Models
+
+- **Large Language Models**
   - [[Modern LLM Ecosystem]]
+
+- **Small Language Models**
   - [[SML Reading List]]
 
-    **Agentic Architectures**
+---
+
+## Retrieval Systems
+
+- **Two-Stage Retrieval**
+  - [[Embeddings and Two-Stage Retrieval Systems]]
+
+  - **Retrieval-Augmented Generation (RAG)**
+    - [[Rag Course]]
+    - [[RAG experiments]]
+      - https://github.com/anywhereinfo/rag-learnings
+
+---
+
+## Agentic Architectures
+
+- **Long-Running / Tool-Using Agents**
+  - [[Agentic Reading List]]
+
+  - **ACE (Agentic Context Engineering)**
     - [[Stanford ACE Framework]]
-    - [[Agentic Reading List]]
