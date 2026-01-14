@@ -1,7 +1,7 @@
-# ML — Non-Linear Learning Index
+# ML — Conceptual Index (Alphabetical)
 
-A personal index for a non-linear journey into machine learning, language models,
-and retrieval-centric systems. Organized by **conceptual category**, not learning order.
+A non-linear learning index organized alphabetically for navigation,
+while preserving the underlying conceptual dependencies.
 
 ---
 
@@ -9,17 +9,29 @@ and retrieval-centric systems. Organized by **conceptual category**, not learnin
 - [[Stanford ACE Framework]]
 - [[Agentic Reading List]]
 
+> Built on top of LLMs; focuses on long-running, tool-using, stateful systems.
+
 ---
 
-## Attention & Representation
+## Attention
 - [[Attention Reading]]
-- [[Representation Reading List]]
+
+> Core mechanism for contextual representation; prerequisite for transformers.
+
+---
+
+## Deep Learning
+- [[Deep Learning List]]
+
+> Neural network–based learning; foundation for representation learning.
 
 ---
 
 ## Embeddings
 - [[Embeddings and Two-Stage Retrieval Systems]]
-- RAG experiments: https://github.com/anywhereinfo/rag-learnings
+- Experiments: https://github.com/anywhereinfo/rag-learnings
+
+> Vector representations derived from representation learning; enable retrieval.
 
 ---
 
@@ -27,11 +39,21 @@ and retrieval-centric systems. Organized by **conceptual category**, not learnin
 - [[Modern LLM Ecosystem]]
 - [[SML Reading List]]
 
+> Transformer-based generative models built on learned representations.
+
 ---
 
-## Machine Learning Foundations
+## Machine Learning
 - [[ML Reading List]]
-- [[Deep Learning List]]
+
+> Statistical learning foundations underlying all subsequent layers.
+
+---
+
+## Representation Learning
+- [[Representation Reading List]]
+
+> Learning reusable features; parent of embeddings and attention.
 
 ---
 
@@ -39,8 +61,12 @@ and retrieval-centric systems. Organized by **conceptual category**, not learnin
 - [[Rag Course]]
 - Canonical repo: https://github.com/anywhereinfo/rag-learnings
 
+> Generation augmented by embedding-based retrieval; downstream of embeddings.
+
 ---
 
 ## Transformers
 - [[Transformer Summary]]
 - [[Transformer Reading List]]
+
+> Attention-based architecture enabling modern language models.
