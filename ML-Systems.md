@@ -1,4 +1,4 @@
-# Conceptual Learning Map
+# Personal Knowledge Base
 
 - **Machine Learning**
   - [[ML Reading List]]
