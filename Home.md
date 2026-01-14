@@ -25,3 +25,5 @@
 ## ML
 [[ML Reading List]]
 
+## Deep Learning
+[[Deep Learning List]]
