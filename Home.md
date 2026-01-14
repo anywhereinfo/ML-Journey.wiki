@@ -27,3 +27,6 @@
 
 ## Deep Learning
 [[Deep Learning List]]
+
+## Small Language Models
+[[SML Reading List]]
