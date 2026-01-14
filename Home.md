@@ -15,6 +15,9 @@
 ## Attention
 [[Attention Reading]]
 
+## Representation Learning
+[[Representation Reading List]]
+
 ## Transformers
 - [[Transformer Summary]]
 - [[Transformer Reading List]]
