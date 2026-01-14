@@ -16,8 +16,8 @@
 [[Attention Reading]]
 
 ## Transformers
-[[Transformer Summary]]
-[[Transformer Reading List]]
+- [[Transformer Summary]]
+- [[Transformer Reading List]]
 
 
 
