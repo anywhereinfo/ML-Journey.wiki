@@ -157,7 +157,6 @@ There is also an **Awesome-LLM-as-a-Judge** collection that aggregates research 
 
 ---
 
-If you’d like, I can also map out a **reading order** (basic → intermediate → advanced) tailored to your current ML knowledge (e.g., logistic regression → SSMs → agents) to make this as efficient as possible.
 
 [1]: https://en.wikipedia.org/wiki/Mamba_%28deep_learning_architecture%29?utm_source=chatgpt.com "Mamba (deep learning architecture)"
 [2]: https://arxiv.org/abs/2405.16406?utm_source=chatgpt.com "SpinQuant: LLM quantization with learned rotations"
