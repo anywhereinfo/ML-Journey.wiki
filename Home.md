@@ -1,69 +1,71 @@
-🧠 A Non-Linear Journey into Machine Learning
+# 🧠 A Non-Linear Journey into Machine Learning
 
-This space documents my non-linear, architecture-first journey into Machine Learning, with a focus on:
+This space documents my **non-linear, architecture-first journey into Machine Learning**, with a focus on:
 
-Representation learning
+- Representation learning  
+- Embeddings & retrieval  
+- Retrieval-augmented generation (RAG)  
+- Agentic and compound AI systems  
+- Practical failure modes and system design considerations  
 
-Embeddings & retrieval
+The goal is not linear coursework, but **conceptual depth with cross-linking** across topics.
 
-Retrieval-augmented generation (RAG)
+---
 
-Agentic and compound AI systems
+## 🧩 Agentic Architectures
+- [[Stanford ACE Framework]]
+- [[Agentic Reading List]]
 
-Practical failure modes and system design considerations
+---
 
-The goal is not linear coursework, but conceptual depth with cross-linking across topics.
+## 🧠 Large Language Models (LLMs)
+- [[Modern LLM Ecosystem]]
 
-🧩 Agentic Architectures
+---
 
-[[Stanford ACE Framework]]
+## 🔍 Embeddings & Retrieval
+- [[Embeddings and Two-Stage Retrieval Systems]]
+- **RAG Experiments & Notes (GitHub):**  
+  https://github.com/anywhereinfo/rag-learnings
 
-[[Agentic Reading List]]
+> This section focuses on embedding geometry, similarity search, re-ranking, chunking strategies, and why multi-stage retrieval is necessary in practice.
 
-🧠 Large Language Models (LLMs)
+---
 
-[[Modern LLM Ecosystem]]
+## 📚 Retrieval-Augmented Generation (RAG)
+- [[Rag Course]]
+- **Canonical RAG Learning Repository:**  
+  https://github.com/anywhereinfo/rag-learnings
 
-🔍 Embeddings & Retrieval
+> Hands-on exploration of RAG architectures, failure modes, and system-level design patterns, complementing the conceptual material.
 
-[[Embeddings and Two-Stage Retrieval Systems]]
+---
 
-RAG Experiments & Notes (GitHub):
-https://github.com/anywhereinfo/rag-learnings
+## 🎯 Attention Mechanisms
+- [[Attention Reading]]
 
-This section focuses on embedding geometry, similarity search, re-ranking, chunking strategies, and why multi-stage retrieval is necessary in practice.
+---
 
-📚 Retrieval-Augmented Generation (RAG)
+## 🧬 Representation Learning
+- [[Representation Reading List]]
 
-[[Rag Course]]
+---
 
-Canonical RAG Learning Repository:
-https://github.com/anywhereinfo/rag-learnings
+## 🔁 Transformers
+- [[Transformer Summary]]
+- [[Transformer Reading List]]
 
-Hands-on exploration of RAG architectures, failure modes, and system-level design patterns, complementing the conceptual material.
+---
 
-🎯 Attention Mechanisms
+## 📐 Machine Learning (Foundations)
+- [[ML Reading List]]
 
-[[Attention Reading]]
+---
 
-🧬 Representation Learning
+## 🧠 Deep Learning
+- [[Deep Learning List]]
 
-[[Representation Reading List]]
+---
 
-🔁 Transformers
-
-[[Transformer Summary]]
-
-[[Transformer Reading List]]
-
-📐 Machine Learning (Foundations)
-
-[[ML Reading List]]
-
-🧠 Deep Learning
-
-[[Deep Learning List]]
-
-🧩 Small Language Models (SLMs)
-
-[[SML Reading List]]
+## 🧩 Small Language Models (SLMs)
+- [[SML Reading List]]
