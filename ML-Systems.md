@@ -1,5 +1,3 @@
-# Personal Knowledge Base
-
 - **Machine Learning**
   - [[ML Reading List]]
   - **Deep Learning**
