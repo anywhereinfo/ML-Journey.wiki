@@ -1,71 +1,50 @@
-# 🧠 A Non-Linear Journey into Machine Learning
+# ML — Non-Linear Learning Index
 
-This space documents my **non-linear, architecture-first journey into Machine Learning**, with a focus on:
-
-- Representation learning  
-- Embeddings & retrieval  
-- Retrieval-augmented generation (RAG)  
-- Agentic and compound AI systems  
-- Practical failure modes and system design considerations  
-
-The goal is not linear coursework, but **conceptual depth with cross-linking** across topics.
+A personal index for my non-linear journey into ML, LLMs, and retrieval-centric systems.
+This wiki is organized by **conceptual anchors**, not courses.
 
 ---
 
-## 🧩 Agentic Architectures
+## Agentic Systems
 - [[Stanford ACE Framework]]
 - [[Agentic Reading List]]
 
 ---
 
-## 🧠 Large Language Models (LLMs)
+## LLM Foundations
 - [[Modern LLM Ecosystem]]
 
 ---
 
-## 🔍 Embeddings & Retrieval
+## Embeddings & Retrieval
 - [[Embeddings and Two-Stage Retrieval Systems]]
-- **RAG Experiments & Notes (GitHub):**  
-  https://github.com/anywhereinfo/rag-learnings
-
-> This section focuses on embedding geometry, similarity search, re-ranking, chunking strategies, and why multi-stage retrieval is necessary in practice.
+- RAG experiments: https://github.com/anywhereinfo/rag-learnings
 
 ---
 
-## 📚 Retrieval-Augmented Generation (RAG)
+## Retrieval-Augmented Generation (RAG)
 - [[Rag Course]]
-- **Canonical RAG Learning Repository:**  
-  https://github.com/anywhereinfo/rag-learnings
-
-> Hands-on exploration of RAG architectures, failure modes, and system-level design patterns, complementing the conceptual material.
+- Canonical repo: https://github.com/anywhereinfo/rag-learnings
 
 ---
 
-## 🎯 Attention Mechanisms
+## Attention & Representation
 - [[Attention Reading]]
-
----
-
-## 🧬 Representation Learning
 - [[Representation Reading List]]
 
 ---
 
-## 🔁 Transformers
+## Transformers
 - [[Transformer Summary]]
 - [[Transformer Reading List]]
 
 ---
 
-## 📐 Machine Learning (Foundations)
+## ML & Deep Learning Foundations
 - [[ML Reading List]]
-
----
-
-## 🧠 Deep Learning
 - [[Deep Learning List]]
 
 ---
 
-## 🧩 Small Language Models (SLMs)
+## Small Language Models
 - [[SML Reading List]]
