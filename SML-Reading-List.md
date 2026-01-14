@@ -1,7 +1,3 @@
-Absolutely — here are **relevant, high-quality links** you can read for *each category* in your syllabus to deepen your understanding. I’m organizing them by topic so you can go straight to the most useful resources.
-
----
-
 ## **1. Architecture: Liquid / Mamba (Future-proofing)**
 
 ### Liquid / State-Space Models
