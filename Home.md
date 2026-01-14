@@ -1,30 +1,13 @@
 # ML — Non-Linear Learning Index
 
-A personal index for my non-linear journey into ML, LLMs, and retrieval-centric systems.
-This wiki is organized by **conceptual anchors**, not courses.
+A personal index for a non-linear journey into machine learning, language models,
+and retrieval-centric systems. Organized by **conceptual category**, not learning order.
 
 ---
 
-## Agentic Systems
+## Agentic Architectures
 - [[Stanford ACE Framework]]
 - [[Agentic Reading List]]
-
----
-
-## LLM Foundations
-- [[Modern LLM Ecosystem]]
-
----
-
-## Embeddings & Retrieval
-- [[Embeddings and Two-Stage Retrieval Systems]]
-- RAG experiments: https://github.com/anywhereinfo/rag-learnings
-
----
-
-## Retrieval-Augmented Generation (RAG)
-- [[Rag Course]]
-- Canonical repo: https://github.com/anywhereinfo/rag-learnings
 
 ---
 
@@ -34,17 +17,30 @@ This wiki is organized by **conceptual anchors**, not courses.
 
 ---
 
-## Transformers
-- [[Transformer Summary]]
-- [[Transformer Reading List]]
+## Embeddings
+- [[Embeddings and Two-Stage Retrieval Systems]]
+- RAG experiments: https://github.com/anywhereinfo/rag-learnings
 
 ---
 
-## ML & Deep Learning Foundations
+## Language Models
+- [[Modern LLM Ecosystem]]
+- [[SML Reading List]]
+
+---
+
+## Machine Learning Foundations
 - [[ML Reading List]]
 - [[Deep Learning List]]
 
 ---
 
-## Small Language Models
-- [[SML Reading List]]
+## Retrieval-Augmented Generation (RAG)
+- [[Rag Course]]
+- Canonical repo: https://github.com/anywhereinfo/rag-learnings
+
+---
+
+## Transformers
+- [[Transformer Summary]]
+- [[Transformer Reading List]]
