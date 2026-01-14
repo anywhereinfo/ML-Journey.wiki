@@ -155,9 +155,6 @@ There is also an **Awesome-LLM-as-a-Judge** collection that aggregates research 
 * For **memory and retrieval**, Graph-RAG papers are great examples of advanced RAG integration.
 * For **I/O and governance**, the structured output and LLM-as-a-judge resources give hands-on grounding.
 
----
-
-
 [1]: https://en.wikipedia.org/wiki/Mamba_%28deep_learning_architecture%29?utm_source=chatgpt.com "Mamba (deep learning architecture)"
 [2]: https://arxiv.org/abs/2405.16406?utm_source=chatgpt.com "SpinQuant: LLM quantization with learned rotations"
 [3]: https://arxiv.org/abs/2310.19102?utm_source=chatgpt.com "Atom: Low-bit Quantization for Efficient and Accurate LLM Serving"
