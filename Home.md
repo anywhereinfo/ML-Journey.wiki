@@ -9,4 +9,7 @@
 ## Embeddings
 [[Embeddings and Two‑Stage Retrieval Systems]]
 
+## Rag
+[[Rag Course]]
+
 
