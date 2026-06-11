@@ -1,5 +1,54 @@
 - **Machine Learning**
   - [[ML Reading List]]
+
+  - **Reinforcement Learning**
+    - [[RL Reading List]]
+    - **Foundations**
+      - [[Sutton and Barto - Reinforcement Learning]]
+      - [[Value Functions, Policies, and Returns]]
+      - [[Policy Evaluation and Policy Improvement]]
+      - [[Temporal-Difference Learning]]
+      - [[Monte Carlo vs TD Learning]]
+      - [[On-Policy vs Off-Policy Learning]]
+      - [[Exploration vs Exploitation]]
+    - **Action-Value Methods**
+      - [[Q-Learning]]
+      - [[SARSA]]
+      - [[Expected SARSA]]
+      - [[State Values vs Action Values]]
+    - **Policy-Based Methods**
+      - [[Policy Gradient Methods]]
+      - [[Actor-Critic Methods]]
+      - [[PPO and Modern Policy Optimization]]
+    - **Decision Making Under Uncertainty**
+      - [[MDPs and Bellman Equations]]
+      - [[POMDPs and Belief States]]
+      - [[Algorithms for Decision Making]]
+      - [[Decision Making Under Uncertainty]]
+    - **Hierarchical Reinforcement Learning**
+      - [[Options Framework]]
+      - [[Skills and Reusable Policies]]
+      - [[Meta-Policy Selection]]
+    - **Multi-Agent Reinforcement Learning**
+      - [[Opponent Modeling]]
+      - [[Self-Play]]
+      - [[Best Response and Nash Equilibrium]]
+      - [[Multi-Agent RL Reading List]]
+    - **Meta-RL and Transfer**
+      - [[Meta-Reinforcement Learning]]
+      - [[Transfer Learning in RL]]
+      - [[Context-Conditioned Policies]]
+      - [[Policy Selection for New Situations]]
+    - **RL Resources**
+      - Sutton and Barto — *Reinforcement Learning: An Introduction*
+      - Kochenderfer, Wheeler, and Wray — *Algorithms for Decision Making*
+      - Kochenderfer — *Decision Making Under Uncertainty*
+      - Bertsekas — *Reinforcement Learning and Optimal Control*
+      - Albrecht, Christianos, and Schäfer — *Multi-Agent Reinforcement Learning: Foundations and Modern Approaches*
+      - OpenAI Spinning Up — https://spinningup.openai.com/
+      - David Silver RL Course — https://www.davidsilver.uk/teaching/
+      - Hugging Face Deep RL Course — https://huggingface.co/learn/deep-rl-course
+
   - **Deep Learning**
     - [[Deep Learning List]]
     - **Representation Learning**
